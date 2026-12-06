@@ -1,4 +1,6 @@
-<h1>Mehdi</h1>
+<p><code>hey there, the void is so quite...</code></p>
+
+<h1>Web Developer, AI and Computer Vision enthusiastic</h1>
 
 <p>
 Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical things where hardware meets software: IoT with ESP32 and Arduino, computer vision, and web interfaces.
@@ -11,6 +13,8 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 </ul>
 
 <h2>Tech Stack</h2>
+
+// i actually worked in all these fields, plus the fbga thing (was forced to, but fun), tho if you got here just know that i didn't find myself fit in any, ig it roots back to the psycological dilemma i'm going through and the low iron thing hahaha, anyway have fun lurking around here and remember that if you call i'll answer only if i'm sleeping cuz then you'll be alone srry bbg #snorlax_mode
 
 <p>
   <picture>
