@@ -2,7 +2,7 @@
 
 <hr>
 
-<h3>Hello and welcome to my hidden space where i go by the name of The Void, in reality I'm just:</h3>
+<h5>Hello and welcome to my hidden space where i go by the name of The Void, in reality I'm just:</h5>
 <h1>Mehdi FERHAT</h1>
 <h2>Web Developer, AI and Computer Vision enthusiastic</h2>
 
