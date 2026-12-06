@@ -13,7 +13,10 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 <h2>Tech Stack</h2>
 
 <p>
-  <img src="assets/stack.svg" alt="C, C++, Python, JavaScript, React, HTML5, CSS, NumPy, pandas, Arduino, ESP32, Multisim" width="420" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <img src="assets/stack-light.svg" alt="C, C++, Python, JavaScript, React, HTML5, CSS, NumPy, pandas, Arduino, ESP32, Multisim" width="420" />
+  </picture>
 </p>
 
 <p><sub>Also: Matplotlib, Affinity Designer, TouchDesigner</sub></p>
@@ -30,7 +33,7 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=flowasme&theme=custom&colors=1E293B,3A5A86,5F82A8,9DB4C8,EEE8D5&stats=true&bg=1E293B&border=EEE8D5&accent=EEE8D5">
-    <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=flowasme&theme=custom&colors=EEE8D5,9DB4C8,5F82A8,3A5A86,1D2F53&stats=true&bg=FDF6E3&border=1D2F53&accent=1D2F53" alt="GitHub contributions, isometric 3D graph" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=flowasme&theme=custom&colors=364563,667081,90959B,C0BFB8,EEE8D5&stats=true&bg=1D2F53&border=EEE8D5&accent=EEE8D5">
+    <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=flowasme&theme=custom&colors=EEE8D5,BABAB5,868C94,515D74,1D2F53&stats=true&bg=FDF6E3&border=1D2F53&accent=1D2F53" alt="GitHub contributions, isometric 3D graph" width="100%" />
   </picture>
 </p>
