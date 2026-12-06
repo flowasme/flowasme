@@ -25,6 +25,15 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 
 <p><sub>Also: Affinity Designer, TouchDesigner, pandas, PlatformIO, Matplotlib... bla bla bla</sub></p>
 
+<h2>Operating Systems</h2>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/os-dark.svg">
+    <img src="assets/os-light.svg" alt="Windows 11, Zorin OS" width="180" />
+  </picture>
+</p>
+
 <h2>Contact</h2>
 
 <p>
