@@ -14,16 +14,16 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 
 <h2>Tech Stack</h2>
 
-// i actually worked in all these fields, plus the fbga thing (was forced to, but fun), tho if you got here just know that i didn't find myself fit in any, ig it roots back to the psycological dilemma i'm going through and the low iron thing hahaha, anyway have fun lurking around here and remember that if you call i'll answer only if i'm sleeping cuz then you'll be alone srry bbg #snorlax_mode
+<!--- i actually worked in all these fields, plus the fbga thing (was forced to, but fun), tho if you got here just know that i didn't find myself fit in any, ig it roots back to the psycological dilemma i'm going through and the low iron thing hahaha, anyway have fun lurking around here and remember that if you call i'll answer only if i'm sleeping cuz then you'll be alone srry bbg #snorlax_mode --->
 
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-    <img src="assets/stack-light.svg" alt="C, C++, Python, JavaScript, React, HTML5, CSS, NumPy, pandas, Arduino, ESP32, Multisim" width="480" />
+    <img src="assets/stack-light.svg" alt="C, C++, Python, JavaScript, React, HTML5, CSS, Arduino, ESP32, Multisim" width="480" />
   </picture>
 </p>
 
-<p><sub>Also: Matplotlib, Affinity Designer, TouchDesigner</sub></p>
+<p><sub>Also: Affinity Designer, TouchDesigner, pandas, PlatformIO, Matplotlib... bla bla bla</sub></p>
 
 <h2>Contact</h2>
 
