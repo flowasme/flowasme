@@ -20,6 +20,8 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 
 <h2>Tech Stack</h2>
 
+<br>
+
 <!--- i actually worked in all these fields, plus the fbga thing (was forced to, but fun), tho if you got here just know that i didn't find myself fit in any, ig it roots back to the psycological dilemma i'm going through and the low iron thing hahaha, anyway have fun lurking around here and remember that if you call i'll answer only if i'm sleeping cuz then you'll be alone sorry bbg #snorlax_mode --->
 
 <p>
@@ -32,6 +34,8 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 <p><sub>Also: Quartus II, Affinity Designer, TouchDesigner, pandas, PlatformIO, Matplotlib... bla bla bla</sub></p>
 
 <h2>Operating Systems</h2>
+
+<br>
 
 <p>
   <picture>
