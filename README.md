@@ -23,7 +23,7 @@ Electrical engineering student at **IGEE (ex-INELEC)**, building practical thing
 ![Affinity Designer](https://img.shields.io/badge/Affinity_Designer-1B72BE?style=flat-square&logo=affinity-designer&logoColor=white)
 
 ##  Contact:
-<img src="https://telegram-card.malith.dev/?username=mostlyme" alt="Mehdi FERHAT" bgColor="#1E293B" style="width: 300px; max-width: 100%; height: auto;" />
+<img src="https://telegram-card.malith.dev/?username=mostlyme" alt="Mehdi FERHAT"  style="width: 300px; bgColor: #1E293B; max-width: 100%; height: auto;" />
 
 ##  GitHub Stats
 
