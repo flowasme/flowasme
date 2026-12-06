@@ -1,6 +1,10 @@
 <p><code>there's no void. there's just the part of you that nobody is connected to. when no one's watching, when no one's responding, you start to wonder if you exist at all. but if you only exist because people perceive you, then you were never really alone in the first place. you were just spread out across everyone's memory of you</code> - Lain Iwakura</p>
 
-<h1>Web Developer, AI and Computer Vision enthusiastic</h1>
+<hr>
+
+<h3>Hello and welcome to my hidden space where i go by the name of The Void, in reality I'm just:</h3>
+<h1>Mehdi FERHAT</h1>
+<h2>Web Developer, AI and Computer Vision enthusiastic</h2>
 
 <p>
 Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical things where hardware meets software: IoT with ESP32 and Arduino, computer vision, and web interfaces.
