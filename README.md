@@ -12,35 +12,9 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 
 <h2>Tech Stack</h2>
 
-<h3>Languages and Web</h3>
-<table>
-  <tr>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/c/1D2F53/EEE8D5" height="40" alt="C" /><br /><sub>C</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/cplusplus/1D2F53/EEE8D5" height="40" alt="C++" /><br /><sub>C++</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/python/1D2F53/EEE8D5" height="40" alt="Python" /><br /><sub>Python</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/javascript/1D2F53/EEE8D5" height="40" alt="JavaScript" /><br /><sub>JavaScript</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/react/1D2F53/EEE8D5" height="40" alt="React" /><br /><sub>React</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/html5/1D2F53/EEE8D5" height="40" alt="HTML5" /><br /><sub>HTML5</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/css/1D2F53/EEE8D5" height="40" alt="CSS" /><br /><sub>CSS</sub></td>
-  </tr>
-</table>
-
-<h3>Data</h3>
-<table>
-  <tr>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/numpy/1D2F53/EEE8D5" height="40" alt="NumPy" /><br /><sub>NumPy</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/pandas/1D2F53/EEE8D5" height="40" alt="pandas" /><br /><sub>pandas</sub></td>
-  </tr>
-</table>
-
-<h3>Hardware and Tools</h3>
-<table>
-  <tr>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/arduino/1D2F53/EEE8D5" height="40" alt="Arduino" /><br /><sub>Arduino</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/espressif/1D2F53/EEE8D5" height="40" alt="ESP32" /><br /><sub>ESP32</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/multisim/1D2F53/EEE8D5" height="40" alt="Multisim" /><br /><sub>Multisim</sub></td>
-  </tr>
-</table>
+<p>
+  <img src="assets/stack.svg" alt="C, C++, Python, JavaScript, React, HTML5, CSS, NumPy, pandas, Arduino, ESP32, Multisim" width="420" />
+</p>
 
 <p><sub>Also: Matplotlib, Affinity Designer, TouchDesigner</sub></p>
 
@@ -52,10 +26,11 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
   </a>
 </p>
 
-<p><a href="https://linkedin.com/in/mehdiferhat">LinkedIn</a></p>
-
 <h2>Contributions</h2>
 
 <p>
-  <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=flowasme&theme=custom&colors=EEE8D5,9DB4C8,5F82A8,3A5A86,1D2F53&stats=true&bg=FDF6E3&border=1D2F53&accent=1D2F53" alt="GitHub contributions, isometric 3D graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=flowasme&theme=custom&colors=1E293B,3A5A86,5F82A8,9DB4C8,EEE8D5&stats=true&bg=1E293B&border=EEE8D5&accent=EEE8D5">
+    <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=flowasme&theme=custom&colors=EEE8D5,9DB4C8,5F82A8,3A5A86,1D2F53&stats=true&bg=FDF6E3&border=1D2F53&accent=1D2F53" alt="GitHub contributions, isometric 3D graph" width="100%" />
+  </picture>
 </p>
