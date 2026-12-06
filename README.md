@@ -23,7 +23,7 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-    <img src="assets/stack-light.svg" alt="C, C++, Python, JavaScript, React, HTML5, CSS, Arduino, ESP32, Multisim" width="480" />
+    <img src="assets/stack-light.svg" alt="C, C++, Python, JavaScript, React, HTML5, CSS, Arduino, ESP32, Multisim" width="700" />
   </picture>
 </p>
 
@@ -34,7 +34,7 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/os-dark.svg">
-    <img src="assets/os-light.svg" alt="Windows 11, Zorin OS" width="180" />
+    <img src="assets/os-light.svg" alt="Windows 11, Zorin OS" width="250" />
   </picture>
 </p>
 
