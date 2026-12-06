@@ -12,7 +12,7 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 
 <ul>
   <li><b>Working with:</b> ESP32, Arduino, Multisim, Affinity, TouchDesigner</li>
-  <li><b>Learning:</b> C++ and React.js</li>
+  <li><b>Learning (Procrastinating):</b> C++ and React.js</li>
   <li><b>Open to:</b> collaborating on practical IoT projects such as sensors, dashboards, and camera-based builds</li>
 </ul>
 
