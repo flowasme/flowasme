@@ -1,4 +1,4 @@
-<p><code>hey there, the void is so quite...</code></p>
+<p><code>there's no void. there's just the part of you that nobody is connected to. when no one's watching, when no one's responding, you start to wonder if you exist at all. but if you only exist because people perceive you, then you were never really alone in the first place. you were just spread out across everyone's memory of you</code> - Lain Iwakura</p>
 
 <h1>Web Developer, AI and Computer Vision enthusiastic</h1>
 
@@ -23,7 +23,7 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
   </picture>
 </p>
 
-<p><sub>Also: Affinity Designer, TouchDesigner, pandas, PlatformIO, Matplotlib... bla bla bla</sub></p>
+<p><sub>Also: Quartus II, Affinity Designer, TouchDesigner, pandas, PlatformIO, Matplotlib... bla bla bla</sub></p>
 
 <h2>Operating Systems</h2>
 
@@ -41,3 +41,5 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
     <img src="https://telegram-card.malith.dev/?username=mostlyme&bgColor=rgba(30,41,59,1)&textColor=%23F1F5F9&subtleTextColor=%23CBD5E1&extraColor=%2393C5FD&shadowColor=rgba(0,0,0,0.2)" alt="Telegram: @mostlyme" width="300" />
   </a>
 </p>
+
+<!--- if you actually reached this point, congrats, dm me --->
