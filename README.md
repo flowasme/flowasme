@@ -2,9 +2,11 @@
 
 <hr>
 
-<h5>Hello and welcome to my hidden space where i go by the name of The Void, in reality I'm just:</h5>
+<h5>Hello and welcome to my hidden space where i go by the name of The Wired, in reality I'm just:</h5>
 <h1>Mehdi FERHAT</h1>
 <h2>Web Developer, AI and Computer Vision enthusiastic</h2>
+
+<br>
 
 <p>
 Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical things where hardware meets software: IoT with ESP32 and Arduino, computer vision, and web interfaces.
