@@ -1,33 +1,61 @@
-# Hi, I'm Mehdi
-
-Electrical engineering student at **IGEE (ex-INELEC)**, building practical things where hardware meets software: IoT with ESP32 and Arduino, computer vision, and web interfaces.
-
--  Working with: ESP32, Arduino, Multisim, Affinity, TouchDesigner
--  Learning: C++ and React.js
--  Open to collaborating on practical IoT projects: sensors, dashboards, camera-based builds
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mehdiferhat)
-
-##  Tech Stack
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=flat-square&logo=Matplotlib&logoColor=black)
-![Affinity Designer](https://img.shields.io/badge/Affinity_Designer-1B72BE?style=flat-square&logo=affinity-designer&logoColor=white)
-
-##  Contact:
-<img src="https://telegram-card.malith.dev/?username=mostlyme" alt="Mehdi FERHAT"  style="width: 300px; bgColor: #1E293B; max-width: 100%; height: auto;" />
-
-##  GitHub Stats
+<h1>Mehdi</h1>
 
 <p>
-  <img height="160" src="https://github-readme-stats.shion.dev/api?username=flowasme&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.shion.dev/api/top-langs/?username=flowasme&theme=transparent&hide_border=true&layout=compact" alt="Top languages" />
+Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical things where hardware meets software: IoT with ESP32 and Arduino, computer vision, and web interfaces.
+</p>
+
+<ul>
+  <li><b>Working with:</b> ESP32, Arduino, Multisim, Affinity, TouchDesigner</li>
+  <li><b>Learning:</b> C++ and React.js</li>
+  <li><b>Open to:</b> collaborating on practical IoT projects such as sensors, dashboards, and camera-based builds</li>
+</ul>
+
+<h2>Tech Stack</h2>
+
+<h3>Languages and Web</h3>
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/c/1D2F53/EEE8D5" height="40" alt="C" /><br /><sub>C</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/cplusplus/1D2F53/EEE8D5" height="40" alt="C++" /><br /><sub>C++</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/python/1D2F53/EEE8D5" height="40" alt="Python" /><br /><sub>Python</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/javascript/1D2F53/EEE8D5" height="40" alt="JavaScript" /><br /><sub>JavaScript</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/react/1D2F53/EEE8D5" height="40" alt="React" /><br /><sub>React</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/html5/1D2F53/EEE8D5" height="40" alt="HTML5" /><br /><sub>HTML5</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/css/1D2F53/EEE8D5" height="40" alt="CSS" /><br /><sub>CSS</sub></td>
+  </tr>
+</table>
+
+<h3>Data</h3>
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/numpy/1D2F53/EEE8D5" height="40" alt="NumPy" /><br /><sub>NumPy</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/pandas/1D2F53/EEE8D5" height="40" alt="pandas" /><br /><sub>pandas</sub></td>
+  </tr>
+</table>
+
+<h3>Hardware and Tools</h3>
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/arduino/1D2F53/EEE8D5" height="40" alt="Arduino" /><br /><sub>Arduino</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/espressif/1D2F53/EEE8D5" height="40" alt="ESP32" /><br /><sub>ESP32</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/multisim/1D2F53/EEE8D5" height="40" alt="Multisim" /><br /><sub>Multisim</sub></td>
+  </tr>
+</table>
+
+<p><sub>Also: Matplotlib, Affinity Designer, TouchDesigner</sub></p>
+
+<h2>Contact</h2>
+
+<p>
+  <a href="https://t.me/mostlyme">
+    <img src="https://telegram-card.malith.dev/?username=mostlyme&bgColor=rgba(30,41,59,1)&textColor=%23F1F5F9&subtleTextColor=%23CBD5E1&extraColor=%2393C5FD&shadowColor=rgba(0,0,0,0.2)" alt="Telegram: @mostlyme" width="300" />
+  </a>
+</p>
+
+<p><a href="https://linkedin.com/in/mehdiferhat">LinkedIn</a></p>
+
+<h2>Contributions</h2>
+
+<p>
+  <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=flowasme&theme=custom&colors=EEE8D5,9DB4C8,5F82A8,3A5A86,1D2F53&stats=true&bg=FDF6E3&border=1D2F53&accent=1D2F53" alt="GitHub contributions, isometric 3D graph" width="100%" />
 </p>
