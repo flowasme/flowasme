@@ -22,6 +22,9 @@ Electrical engineering student at **IGEE (ex-INELEC)**, building practical thing
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=flat-square&logo=Matplotlib&logoColor=black)
 ![Affinity Designer](https://img.shields.io/badge/Affinity_Designer-1B72BE?style=flat-square&logo=affinity-designer&logoColor=white)
 
+##  You can reach me at:
+<img src="https://telegram-card.malith.dev/?username=mostlyme" alt="Mehdi FERHAT" style="width: 300px; max-width: 100%; height: auto;" />
+
 ##  GitHub Stats
 
 <p>
