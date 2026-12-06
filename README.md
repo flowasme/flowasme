@@ -1,4 +1,4 @@
-<p><code>there's no void. there's just the part of you that nobody is connected to. when no one's watching, when no one's responding, you start to wonder if you exist at all. but if you only exist because people perceive you, then you were never really alone in the first place. you were just spread out across everyone's memory of you</code> - Lain Iwakura</p>
+<p><code>there's no void. there's just the part of you that nobody is connected to. when no one's watching, when no one's responding, you start to wonder if you exist at all. but if you only exist because people perceive you, then you were never really alone in the first place. you were just spread out across everyone's memory of you</code> - Lain Iwakura</p> <!--- she didn't say it, but it matches what she would've --->
 
 <hr>
 
@@ -35,6 +35,7 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/os-dark.svg">
     <img src="assets/os-light.svg" alt="Windows 11, Zorin OS" width="250" />
+<!--- i'm actually using windows not zorin os, cuz there's limited support to some apps and stuff, so ig ill wait till i don't need them, after thinking i might use fedora or ubuntu paired with gnome, feels like the sweet spot without risking my last piece of mind i have left --->
   </picture>
 </p>
 
@@ -42,7 +43,7 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 
 <p>
   <a href="https://t.me/mostlyme">
-    <img src="https://telegram-card.malith.dev/?username=mostlyme&bgColor=rgba(30,41,59,1)&textColor=%23F1F5F9&subtleTextColor=%23CBD5E1&extraColor=%2393C5FD&shadowColor=rgba(0,0,0,0.2)" alt="Telegram: @mostlyme" width="500" />
+    <img src="https://telegram-card.malith.dev/?username=mostlyme&bgColor=rgba(30,41,59,1)&textColor=%23F1F5F9&subtleTextColor=%23CBD5E1&extraColor=%2393C5FD&shadowColor=rgba(0,0,0,0.2)" alt="Telegram: @mostlyme" width="400" />
   </a>
 </p>
 
