@@ -45,7 +45,7 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
 
 <p>
   <a href="https://t.me/mostlyme">
-    <img src="https://telegram-card.malith.dev/?username=mostlyme&bgColor=rgba(30,41,59,1)&textColor=%23F1F5F9&subtleTextColor=%23CBD5E1&extraColor=%2393C5FD&shadowColor=rgba(0,0,0,0.2)" alt="Telegram: @mostlyme" width="400" />
+    <img src="https://telegram-card.malith.dev/?username=mostlyme&bgColor=rgba(29,47,83,1)&textColor=%23F8FAFC&subtleTextColor=%23CBD5E1&extraColor=%237DD3FC&shadowColor=rgba(0,0,0,0.3)&v=3" alt="Telegram: @mostlyme" width="300" />
   </a>
 </p>
 
