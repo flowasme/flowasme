@@ -2,7 +2,7 @@
 
 <hr>
 
-<h5>Hello and welcome to my hidden space where i go by the name of The Wired, in reality I'm just:</h5>
+<h5>Hello and welcome to my hidden space where i go by the name of echoske, in reality I'm just:</h5>
 <h1>Mehdi FERHAT</h1>
 <h2>Web Developer, AI and Computer Vision enthusiastic</h2>
 
@@ -41,7 +41,6 @@ Electrical engineering student at <b>IGEE (ex-INELEC)</b>, building practical th
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/os-dark.svg">
     <img src="assets/os-light.svg" alt="Windows 11, Zorin OS" width="250" />
-<!--- i'm actually using windows not zorin os, cuz there's limited support to some apps and stuff, so ig ill wait till i don't need them, after thinking i might use fedora or ubuntu paired with gnome, feels like the sweet spot without risking my last piece of mind i have left --->
   </picture>
 </p>
 
